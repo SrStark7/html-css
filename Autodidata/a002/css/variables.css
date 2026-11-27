@@ -1,0 +1,29 @@
+:root {
+
+    /* --CORES-- */
+
+    --p1:    #A78BFA;
+    --p2:    #8B5CF6;
+    --p3:    #7C3AED;
+    --p4:    #5B21B6;
+    --p5:    #4C1D95;
+    --p6:    #280059;
+
+    --dark:  #0A0019;
+    --light: #CBCBCB;
+
+    /* --TIPOGRAFIA-- */
+
+    --f-p: "Nunito", sans-serif;
+    --f-s: "Roboto", sans-serif;
+
+    --fs-h1:    3.25rem;
+    --fs-h2:    2.5rem;
+    --fs-h3:    2rem;
+    --fs-h4:    .75rem;
+    --fs-p:     1rem;
+
+    --fw-l: 100;
+    --fw-m: 700;
+    --fw-b: 900;
+}

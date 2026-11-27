@@ -1,0 +1,145 @@
+@charset "UTF-8";
+
+@import url("https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+
+@font-face {
+    font-family: "Tech";
+    src: url(fontes/idroid.otf);
+}
+
+* {
+    font-family: "Nunito";
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    background-color: #97e7ba;
+}
+
+header {
+    background-image: linear-gradient(#53b97f 0%, #195935 85%);
+    padding: 20px 10px;
+
+    min-height: 150px;
+}
+
+header > h1, header > p {
+    text-align: center;
+    font-family: "Nunito";
+    color: white;
+}
+
+
+h1, h2{
+    font-family: "Tech";
+    margin: 10px 0px;
+    color: #195935;
+}
+
+h2 {
+    background-image: linear-gradient(to left, #ffffff 0%, #9dccb2 70%);
+    padding: 4px;
+}
+
+nav {
+    background-color: #195935;
+    padding: 6px;
+}
+
+nav > a {
+    text-decoration: none;
+    color: #bfffdb;
+    font-weight: bold;
+    padding: 5px;
+    transition: 0.5s;
+    border-radius: 8px;
+    
+}
+
+nav > a:hover {
+    transition: 0.5s;
+    background-color: #53b97f;
+    padding: 5px;
+    border-radius: 8px;
+    color: #195935;
+}
+
+main {
+    background-color: white;
+    padding: 20px;
+    max-width: 900px;
+    margin: auto;
+    height: 100%;
+}
+
+.destaque {
+    font-weight: 900;
+    color: #195935;
+}
+
+p {
+    text-indent: 2em;
+}
+
+p > a {
+    text-decoration: none;
+    font-weight: 900;
+    color: #195935;
+}
+
+p > a::after {
+    content: " 🔗";
+}
+
+img {
+    display: block;
+    margin: auto;
+    padding: 10px;
+}
+
+aside {
+    background-color: #195935;
+    padding: 20px 40px;
+}
+
+iframe {
+    display: block;
+    margin: auto;
+    width: 100%;
+    max-width: 800px;
+    aspect-ratio: 16 / 9;
+}
+
+article {
+    background-color: #80E2AB;
+    box-sizing: border-box;
+    padding: 0px 0px 20px 0px; 
+    margin: 40px 0px 10px 0px;
+    border-radius: 1em;
+}
+
+h4 {
+    color: white;
+    background-color: #195935;
+    padding: 0.5em;
+    border-radius: 1em 1em 0px 0px;
+}
+
+#listo {
+    padding-left: 10px;
+}
+
+.lista {
+    columns: 2;
+    padding-left: 10px;
+}
+
+li {
+    text-decoration: underline;
+    list-style: none;
+}
+
+li::before {
+    content: "✔️ ";
+}

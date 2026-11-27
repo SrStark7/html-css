@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Links</title>
+    <style>
+
+        /*  SELETORES PERSONALIZADOS
+            #   = id (Só pode ser usado em um elemento)
+            .   = class (Pode ser usado em vários elementos)
+            :   = pseudo-class (É usado para definir um estado de um elemento)
+            ::  = pseudo-element (è usado para adicionar conteúdo a um elemento)
+            >   = children (É um elemento que esta dentro de outro)
+        
+        */
+
+        body {
+            font-family: sans-serif;
+        }
+
+        a {
+            color: red;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:visited {
+            color: blueviolet;
+        }
+
+        a:hover {
+            color: black;
+            text-decoration: underline;
+        }
+
+        a:active {
+            color: yellow;
+        }
+        
+        .especial {
+            background-color: pink;
+        }
+
+        .especial::before {
+            content: '➡ ';
+        }
+
+        .especial::after {
+            content: ' ⬅';
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Personalizando Links</h1>
+    <ul>
+        <li><a target="_blank" href="https://gustavoguanabara.github.io">Repositório GitHub</a></li>
+        <li><a target="_blank" href="https://youtube.com/cursoemvideo" class="especial">Canal do YouTube</a></li>
+        <li><a target="_blank" href="https://cursoemvideo.com">Site do curso em video</a></li>
+    </ul>
+    
+</body>
+</html>

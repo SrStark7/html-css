@@ -1,0 +1,33 @@
+@charset "UTF-8";
+
+body {
+    background-color: var(--dark);
+    color: white;
+}
+
+header {
+    padding: 10px;
+
+    background-color: var(--p6);
+    margin: auto;
+}
+
+header div {
+    padding: 0px 60px;
+
+    display: flex;
+    justify-content: space-between;
+}
+
+nav {
+    align-self: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+strong {
+    color: var(--p3)
+}
