@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabelas</title>
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        table {
+            width: 500px;
+            border-collapse: collapse;
+            position: relative;
+        }
+
+        td, th {
+            border: 1px solid black;
+            padding: 10px
+        }
+
+        caption {
+            font-size: 1.5em;
+            font-weight: bold;
+            padding: 10px;
+            background-color: lightgray;
+            border: 1px solid black;
+        }
+
+        thead, tfoot {
+            color: white;
+            background-color: rgb(48, 48, 48);
+        }
+
+        thead > tr > th {
+            position: sticky;
+            top: -1px;
+            background-color: rgb(48, 48, 48)
+        }
+
+        tbody > tr:nth-child(odd) { /* 2n-1 */
+            background-color: white;
+        }
+
+        tbody > tr:nth-child(even) { /* 2n */
+            background-color: lightgray;
+        }
+
+        td.numero {
+            text-align: right;
+        }
+
+
+
+    </style>
+</head>
+<body>
+    <h1>Uso de tabelas grandes</h1>
+    <!--
+        ANATOMIA PARA TABELAS GRANDES
+        TABLE
+            THEAD
+                TR, TD, TH
+            TBODY
+                TR, TD, TH
+            TFOOT
+                TR, TD, TH
+    
+    -->
+
+    <table>
+        <caption>População das Unidades Federativas</caption>
+        <thead>
+            <tr>
+                <th scope="col">Estado</th>
+                <th scope="col" style="width: 50px;">População</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>São Paulo</td>
+                <td class="numero">45.919.049</td>
+            </tr>
+            <tr>
+                <td>Minas Gerais</td>
+                <td class="numero">21.160.791</td>
+            </tr>
+            <tr>
+                <td>Rio de Janeiro</td>
+                <td class="numero">17.264.534</td>
+            </tr>
+            <tr>
+                <td>São Paulo</td>
+                <td class="numero">45.919.049</td>
+            </tr>
+            <tr>
+                <td>Minas Gerais</td>
+                <td class="numero">21.160.791</td>
+            </tr>
+            <tr>
+                <td>Rio de Janeiro</td>
+                <td class="numero">17.264.534</td>
+            <tr>                                                                                                                                                           
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <td scope="row">Total de Habitantes</td>
+                <td class="numero"><strong>259.698.568</strong></td>
+            </tr>
+
+        </tfoot>
+    </table>
+
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse maxime minus atque vitae, fugit adipisci et, quos tempora asperiores labore eaque suscipit veritatis id aliquid modi nesciunt recusandae minima voluptatem?Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni nesciunt expedita rem molestiae. Nulla dolor modi quos tenetur illum quo aliquam architecto, atque quod facilis impedit, hic cupiditate totam recusandae! Lorem, ipsum dolor sit amet consectetur adipisicing elit. Fuga excepturi nihil repellat id rerum modi architecto nisi dicta nobis iste dolore aliquid recusandae illo ab quos perferendis amet, quis officiis? Lorem ipsum dolor sit amet consectetur adipisicing elit. Quibusdam fugit vitae facere cumque possimus, nostrum velit iusto molestias assumenda quos, minus adipisci, dolorum debitis placeat accusantium corporis. Beatae, asperiores officia. Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic odio, enim veniam alias quam velit aut reprehenderit nostrum culpa eaque eos quas recusandae, incidunt laborum quaerat ducimus inventore amet? Voluptates.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse maxime minus atque vitae, fugit adipisci et, quos tempora asperiores labore eaque suscipit veritatis id aliquid modi nesciunt recusandae minima voluptatem?Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni nesciunt expedita rem molestiae. Nulla dolor modi quos tenetur illum quo aliquam architecto, atque quod facilis impedit, hic cupiditate totam recusandae! Lorem, ipsum dolor sit amet consectetur adipisicing elit. Fuga excepturi nihil repellat id rerum modi architecto nisi dicta nobis iste dolore aliquid recusandae illo ab quos perferendis amet, quis officiis? Lorem ipsum dolor sit amet consectetur adipisicing elit. Quibusdam fugit vitae facere cumque possimus, nostrum velit iusto molestias assumenda quos, minus adipisci, dolorum debitis placeat accusantium corporis. Beatae, asperiores officia. Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic odio, enim veniam alias quam velit aut reprehenderit nostrum culpa eaque eos quas recusandae, incidunt laborum quaerat ducimus inventore amet? Voluptates.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse maxime minus atque vitae, fugit adipisci et, quos tempora asperiores labore eaque suscipit veritatis id aliquid modi nesciunt recusandae minima voluptatem?Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni nesciunt expedita rem molestiae. Nulla dolor modi quos tenetur illum quo aliquam architecto, atque quod facilis impedit, hic cupiditate totam recusandae! Lorem, ipsum dolor sit amet consectetur adipisicing elit. Fuga excepturi nihil repellat id rerum modi architecto nisi dicta nobis iste dolore aliquid recusandae illo ab quos perferendis amet, quis officiis? Lorem ipsum dolor sit amet consectetur adipisicing elit. Quibusdam fugit vitae facere cumque possimus, nostrum velit iusto molestias assumenda quos, minus adipisci, dolorum debitis placeat accusantium corporis. Beatae, asperiores officia. Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic odio, enim veniam alias quam velit aut reprehenderit nostrum culpa eaque eos quas recusandae, incidunt laborum quaerat ducimus inventore amet? Voluptates.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse maxime minus atque vitae, fugit adipisci et, quos tempora asperiores labore eaque suscipit veritatis id aliquid modi nesciunt recusandae minima voluptatem?Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni nesciunt expedita rem molestiae. Nulla dolor modi quos tenetur illum quo aliquam architecto, atque quod facilis impedit, hic cupiditate totam recusandae! Lorem, ipsum dolor sit amet consectetur adipisicing elit. Fuga excepturi nihil repellat id rerum modi architecto nisi dicta nobis iste dolore aliquid recusandae illo ab quos perferendis amet, quis officiis? Lorem ipsum dolor sit amet consectetur adipisicing elit. Quibusdam fugit vitae facere cumque possimus, nostrum velit iusto molestias assumenda quos, minus adipisci, dolorum debitis placeat accusantium corporis. Beatae, asperiores officia. Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic odio, enim veniam alias quam velit aut reprehenderit nostrum culpa eaque eos quas recusandae, incidunt laborum quaerat ducimus inventore amet? Voluptates.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse maxime minus atque vitae, fugit adipisci et, quos tempora asperiores labore eaque suscipit veritatis id aliquid modi nesciunt recusandae minima voluptatem?Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni nesciunt expedita rem molestiae. Nulla dolor modi quos tenetur illum quo aliquam architecto, atque quod facilis impedit, hic cupiditate totam recusandae! Lorem, ipsum dolor sit amet consectetur adipisicing elit. Fuga excepturi nihil repellat id rerum modi architecto nisi dicta nobis iste dolore aliquid recusandae illo ab quos perferendis amet, quis officiis? Lorem ipsum dolor sit amet consectetur adipisicing elit. Quibusdam fugit vitae facere cumque possimus, nostrum velit iusto molestias assumenda quos, minus adipisci, dolorum debitis placeat accusantium corporis. Beatae, asperiores officia. Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic odio, enim veniam alias quam velit aut reprehenderit nostrum culpa eaque eos quas recusandae, incidunt laborum quaerat ducimus inventore amet? Voluptates.</p>
+    
+
+
+</body>
+</html>
